@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug in mcp-radar
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: What happened? What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps to reproduce the issue
+      placeholder: |
+        1. Run `mcp-radar scan "..."`
+        2. See error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: mcp-radar Version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python Version
+      placeholder: "3.12"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: "Windows 11 / macOS 14 / Ubuntu 24.04"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Output
+      description: Paste the full error output (use `mcp-radar -v` for debug logs)
+      render: shell
